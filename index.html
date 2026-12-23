@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Aya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Happy Birthday, Aya ♡</h1>
+      <p>A little surprise made with love, just for you.</p>
+
+      <div class="password-box">
+        <label for="secretPassword" class="password-label">Enter our secret password</label>
+        <input
+          type="password"
+          id="secretPassword"
+          class="password-input"
+          placeholder="27/12/2026"
+          autocomplete="off"
+        />
+        <p id="passwordError" class="password-error" aria-live="polite"></p>
+      </div>
+
+      <button id="openSurpriseBtn" class="surprise-btn" type="button">OPEN YOUR SURPRISE 🎁</button>
+
+      <div class="music-bar">
+        <button id="toggleMusicBtn" class="music-btn" type="button">♫ Play Song</button>
+      </div>
+      <audio id="birthdayAudio" src="./song.mp3" loop preload="metadata"></audio>
+    </div>
+  </header>
+
+  <main id="surpriseContent" class="hidden-section">
+    <section class="letter-band">
+      <div class="torn-paper">
+        <span class="bunny-badge" aria-hidden="true">🧸</span>
+        <h2>To My Dearest Aya ♡</h2>
+        <p class="letter-body">
+          Dear Aya,<br />
+          Happy Birthday to my beautiful sister!<br />
+          I'm so lucky to have you in my life. Thank you for being part of my happiest memories.<br />
+          I hope your new year is full of happiness, love, laughter, and everything your heart wishes for.<br />
+          I love you more than words can say.<br />
+          <em>Forever your sister ♡</em>
+        </p>
+        <figure class="mini-polaroid">
+          <img src="./images/letter-photo.jpeg" alt="Aya and sister" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="collage-band">
+      <div class="collage-header">
+        <h2>Our Little World ♡</h2>
+        <p>Some memories are forever</p>
+      </div>
+      <div id="collageGrid" class="collage-grid"></div>
+    </section>
+
+    <section class="outro-band">
+      <p class="outro-text">
+        I want you to know that I'm so proud of you.<br />
+        You're one of the best people in my life, and I'm so lucky to have you as my sister.
+        You're always there for me, supporting me and encouraging me whenever I need you.
+        You're the person who believes in me the most, and I can't thank you enough for that.
+        I hope you always stay happy, because you deserve all the beautiful things in this world.<br />
+        <strong>I love you so much, Aya. ♡</strong>
+      </p>
+
+      <div class="gift-showcase">
+        <figure class="heart-polaroid tilt-left">
+          <img src="./images/left-gift.jpeg" alt="Memory 1" />
+        </figure>
+
+        <div class="gift-box-wrap" aria-hidden="true">
+          <div class="bear">🧸</div>
+          <div class="box-lid"></div>
+          <div class="box-body">♡</div>
+        </div>
+
+        <figure class="heart-polaroid tilt-right">
+          <img src="./images/right-gift.jpeg" alt="Memory 2" />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
